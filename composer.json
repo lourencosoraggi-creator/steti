@@ -1,0 +1,13 @@
+{
+    "name": "clinic/appointment-scheduler",
+    "description": "An appointment scheduling system for a beauty clinic.",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "require": {
+        "google/apiclient": "^2.12.1"
+    }
+}
